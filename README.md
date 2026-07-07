@@ -1,4 +1,4 @@
 # Python-basics
-This is my first Repository.
+This is my git first Repository.
 <br>
 Author-Raushan kumar.
